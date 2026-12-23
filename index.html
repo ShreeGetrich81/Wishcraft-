@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Create beautiful personalized greeting cards for Christmas, birthdays, anniversaries and every special moment with WishCraft.">
+  <meta name="theme-color" content="#17152b">
+  <title>WishCraft — Make someone's day magical</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">✦</span> WishCraft</a>
+  <nav><a href="#studio">Card maker</a><a href="#templates">Templates</a><a href="#custom">Custom cards</a></nav>
+  <a class="top-cta" href="#studio">Create a card <span>↗</span></a>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow"><span></span> LITTLE MOMENTS. BEAUTIFULLY MADE.</div>
+      <h1>Make someone's<br><em>day magical.</em></h1>
+      <p>Thoughtful greetings, made personal. Create a card in minutes, add your words, and share a little happiness.</p>
+      <div class="hero-actions"><a class="button primary" href="#studio">Create your card <span>→</span></a><a class="text-link" href="#templates">Explore designs ↓</a></div>
+      <div class="hero-note"><span class="avatar-stack"><b>✿</b><b>♡</b><b>✦</b></span><span>Made for the people who matter.</span></div>
+    </div>
+    <div class="hero-art">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="floating-note note-a">a little joy ✨</div>
+      <div class="floating-note note-b">made with love</div>
+      <div class="hero-card"><div class="hero-card-top">A NOTE FOR YOU</div><div class="hero-flower">✿</div><div class="hero-card-title">Just because<br><i>you matter.</i></div><div class="hero-card-bottom">WITH LOVE, ALWAYS</div></div>
+      <span class="spark s1">✧</span><span class="spark s2">✦</span><span class="spark s3">✧</span>
+    </div>
+  </section>
+
+  <section class="ad-slot" aria-label="Advertisement"><span>ADVERTISEMENT</span><div>Ad space · Your content comes first</div></section>
+
+  <section class="section studio-section" id="studio">
+    <div class="section-heading"><div><div class="eyebrow">YOUR CREATIVE CORNER</div><h2>The card <em>studio.</em></h2></div><p>Choose a design, make it yours, and take it with you.</p></div>
+    <div class="studio-grid">
+      <div class="editor panel">
+        <div class="panel-title"><span>01</span> Personalize your card</div>
+        <label for="recipient">Recipient's name</label><input id="recipient" maxlength="38" value="Someone Special" placeholder="Enter a name">
+        <label for="message">Your message</label><textarea id="message" maxlength="220" rows="4">Wishing you a day filled with little joys, big smiles and everything beautiful.</textarea>
+        <label>Choose a design</label><div class="theme-picker" id="themePicker">
+          <button class="theme-choice selected" data-theme="blush"><span class="swatch blush"></span>Blush</button>
+          <button class="theme-choice" data-theme="midnight"><span class="swatch midnight"></span>Midnight</button>
+          <button class="theme-choice" data-theme="sage"><span class="swatch sage"></span>Sage</button>
+          <button class="theme-choice" data-theme="gold"><span class="swatch gold"></span>Golden</button>
+        </div>
+        <label for="occasion">Occasion</label><select id="occasion"><option>Just for you</option><option>Happy Birthday</option><option>Merry Christmas</option><option>Happy Anniversary</option><option>Congratulations</option><option>Thank You</option><option>Happy New Year</option></select>
+        <div class="editor-actions"><button class="button primary full" id="downloadBtn">Download card · PNG ↓</button><button class="button secondary full" id="shareBtn">Share greeting ↗</button></div>
+        <p class="microcopy">Your card is created in your browser. No account needed.</p>
+      </div>
+      <div class="preview-wrap">
+        <div class="preview-label"><span>LIVE PREVIEW</span><span class="live-dot"></span></div>
+        <div class="greeting-card theme-blush" id="greetingCard">
+          <div class="card-decor decor-top">✦　✧　✦　✧　✦</div><div class="card-inner">
+            <div class="card-kicker">A LITTLE SOMETHING FOR YOU</div><div class="card-symbol" id="cardSymbol">✿</div>
+            <div class="card-heading" id="cardHeading">Just for you</div><div class="card-name" id="cardName">Someone Special</div>
+            <div class="card-message" id="cardMessage">Wishing you a day filled with little joys, big smiles and everything beautiful.</div>
+            <div class="card-signoff">WITH WARM WISHES <span>♥</span></div>
+          </div><div class="card-decor decor-bottom">✧　✦　✧　✦　✧</div>
+        </div>
+        <div class="preview-tip">✧ A little kindness looks good on everyone.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section templates-section" id="templates">
+    <div class="section-heading"><div><div class="eyebrow">FIND YOUR FEELING</div><h2>Made for every <em>moment.</em></h2></div><p>Start with a mood. Your words make it yours.</p></div>
+    <div class="template-grid">
+      <button class="template-card tc-birthday" data-occasion="Happy Birthday"><span class="template-icon">🎂</span><span class="template-name">Birthday wishes</span><small>Celebrate their kind of wonderful</small><b>MAKE THIS CARD ↗</b></button>
+      <button class="template-card tc-christmas" data-occasion="Merry Christmas"><span class="template-icon">✳</span><span class="template-name">Christmas magic</span><small>Warm wishes, winter wonder</small><b>MAKE THIS CARD ↗</b></button>
+      <button class="template-card tc-love" data-occasion="Happy Anniversary"><span class="template-icon">♡</span><span class="template-name">Love & anniversary</span><small>For your favourite person</small><b>MAKE THIS CARD ↗</b></button>
+      <button class="template-card tc-thanks" data-occasion="Thank You"><span class="template-icon">✿</span><span class="template-name">A little thank you</span><small>Gratitude, beautifully said</small><b>MAKE THIS CARD ↗</b></button>
+    </div>
+  </section>
+
+  <section class="custom-section" id="custom"><div class="custom-inner"><div><div class="eyebrow light">SOMETHING ONE OF A KIND</div><h2>Have a special idea<br>in <em>mind?</em></h2><p>Tell us what you're imagining. Request a made-to-order greeting for a birthday, celebration, business or someone special.</p><a class="button cream" href="mailto:hello@YOUR-DOMAIN.com?subject=Custom%20WishCraft%20card%20request">Request a custom card ↗</a></div><div class="custom-stamp">MADE<br><span>FOR</span><br>YOU <b>✦</b></div></div></section>
+
+  <section class="section extras-section"><div class="section-heading"><div><div class="eyebrow">A FEW LOVELY EXTRAS</div><h2>Make the moment <em>more.</em></h2></div><p>Thoughtful add-ons for thoughtful people.</p></div>
+    <div class="extras-grid"><div class="extra-card"><div class="extra-icon">✧</div><h3>Premium collection</h3><p>Unlock exclusive artwork, extra styles and special seasonal collections.</p><a href="mailto:hello@YOUR-DOMAIN.com?subject=WishCraft%20premium%20collection">Explore premium ↗</a></div><div class="extra-card"><div class="extra-icon">♡</div><h3>Little gift ideas</h3><p>Find something lovely to pair with your greeting.</p><a href="YOUR-AFFILIATE-LINK" target="_blank" rel="sponsored noopener">Discover gift ideas ↗</a></div><div class="extra-card"><div class="extra-icon">✉</div><h3>Made just for you</h3><p>Need a custom message or a unique design? Let's make it happen.</p><a href="mailto:hello@YOUR-DOMAIN.com?subject=Custom%20WishCraft%20card">Talk to us ↗</a></div></div>
+  </section>
+  <section class="newsletter"><div><div class="eyebrow light">A LITTLE INSPIRATION, NOW AND THEN</div><h2>Make room for <em>more joy.</em></h2><p>Follow along for seasonal card ideas and kind words to share.</p></div><a class="button cream" href="#studio">Create something lovely ↗</a></section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">✦</span> WishCraft</a><span>Made with a little extra love. © <span id="year"></span> WishCraft.</span><div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:hello@YOUR-DOMAIN.com">Contact</a></div></footer>
+<script src="app.js"></script>
+<!-- AdSense: after approval, replace ca-pub-XXXXXXXXXXXXXXXX and uncomment the script below.
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+</body></html>
